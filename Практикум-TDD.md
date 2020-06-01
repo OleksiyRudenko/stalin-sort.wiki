@@ -11,7 +11,7 @@
 Убедись, что у тебя установлены свейжашие версии:
 - [git](https://git-scm.com/downloads)
 - [node](https://nodejs.org/en/download/)
-- [yarn 1](https://classic.yarnpkg.com/en/docs/install/)
+- [yarn 1.x](https://classic.yarnpkg.com/en/docs/install/)
 
 ## Настройка проекта
 

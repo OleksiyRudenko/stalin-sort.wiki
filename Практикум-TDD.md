@@ -8,7 +8,30 @@
 
 ## Среда разработки
 
-Убедись, что у тебя установлены:
-- git
-- node
-- yarn
+Убедись, что у тебя установлены свейжашие версии:
+- [git](https://git-scm.com/downloads)
+- [node](https://nodejs.org/en/download/)
+- [yarn](https://classic.yarnpkg.com/en/docs/install/)
+
+## Настройка проекта
+
+1. Сделай форк [этого репозитория](https://bit.ly/3bEJnTh)
+![image](https://user-images.githubusercontent.com/8686631/83401162-e3679280-a40c-11ea-8762-c335658b6c65.png)
+
+2. Перейди в свой форк и скопируй ссылку на репозиторий для клонирования
+![image](https://user-images.githubusercontent.com/8686631/83401315-3b05fe00-a40d-11ea-8acb-b754919d42bb.png)
+
+3. На своём компе найди место, где ты, обычно, создаёшь проекты и создай клон (используй URL из п.2 выше)
+```
+git clone https://github.com/YourUsername/stalin-sort.git
+```
+
+4. Зайди в локальный клон проекта и установи зависимости
+```
+cd stalin-sort
+yarn
+```
+
+Теперь не придётся тратить время на подготовку проекта во время воркшопа.
+
+На воркшопе мы начнём работу с версией 4.0.2 проекта.
